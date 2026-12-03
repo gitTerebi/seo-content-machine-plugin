@@ -52,7 +52,7 @@ If you set an API key in SCM (Settings > App > Api secret key), pass it as `SCM_
 | `workspace_documents_edit` | Replace exact text in one SEO Workspace document |
 | `task_list`, `task_get`, `task_results` | List SCM tasks, read one with its log, read the result rows of its last run, which point to its output files |
 | `task_run`, `task_cancel`, `task_delete` | Start (or start over with `fromStart`), stop or delete a task |
-| `page_pipeline_upsert` | Create or change a Page Pipeline: AI pages from page templates, or articles scraped from search results, for a list of keywords |
+| `page_pipeline_upsert` | Create or change a Page Pipeline: AI pages from page skills, or articles scraped from search results, for a list of keywords |
 | `dynamic_pages_create` | Extract values from rendered pages into CSV with CSS selectors |
 | `static_pages_create` | Fetch pages without a browser and save each as a cleaned article |
 | `site_crawler_create` | Crawl a site and save the links it finds |
