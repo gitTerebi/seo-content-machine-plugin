@@ -2,14 +2,14 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.seocontentmachine/scm",
   "title": "SEO Content Machine",
-  "description": "Run SEO Content Machine tasks from an MCP client: scraping, crawls, Google Maps, Workspace pages.",
+  "description": "Plan pages in an SEO Workspace and have SCM research, write and review each one as a draft.",
   "websiteUrl": "https://seocontentmachine.com/?utm_source=npm-mcp&utm_medium=mcp&utm_campaign=mcp-registry&utm_content=website",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "seo-content-machine-mcp",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "transport": {
         "type": "stdio"
       },

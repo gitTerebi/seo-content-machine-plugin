@@ -1,6 +1,17 @@
 # SEO Content Machine plugin for Claude Code
 
-Lets Claude Code drive [SEO Content Machine](https://seocontentmachine.com/?utm_source=npm-mcp&utm_medium=mcp&utm_campaign=github&utm_content=readme) (SCM), the desktop SEO workspace. Claude can create and run SCM tasks and read their results:
+[![gitTerebi/seo-content-machine-plugin MCP server](https://glama.ai/mcp/servers/gitTerebi/seo-content-machine-plugin/badges/score.svg)](https://glama.ai/mcp/servers/gitTerebi/seo-content-machine-plugin)
+
+Lets Claude Code plan SEO pages with [SEO Content Machine](https://seocontentmachine.com/?utm_source=npm-mcp&utm_medium=mcp&utm_campaign=github&utm_content=readme) (SCM), the desktop SEO workspace, and have SCM write them:
+
+- plan pages in an SEO Workspace: the brief, the page list and the site plan of hubs and the pages under them
+- read the Workspace's pages, site plan and the Search Console data the user imported in the app
+- hand a batch of pages to a Page Pipeline, which researches, writes and reviews each page and saves it as a draft
+- follow the run, read the drafts and their review scores, and resume or stop a run
+
+The user reviews and publishes the drafts in the SCM app.
+
+Claude can also create and run SCM's other tasks and read their results:
 
 - scrape articles from search results for a keyword list
 - crawl a site and list its internal links
@@ -9,7 +20,6 @@ Lets Claude Code drive [SEO Content Machine](https://seocontentmachine.com/?utm_
 - save the subtitles of YouTube videos
 - download archive.org copies of a site
 - extract values from pages into CSV
-- plan pages in an SEO Workspace and have SCM research, write and review them
 
 The plugin adds SCM's MCP server and two skills: `scm`, which shows Claude how to use the tools, and `local-seo`, which plans and writes local service pages for every service in every town a business covers.
 
@@ -46,10 +56,10 @@ You can open SCM before or after Claude Code. The SCM tools appear once SCM is r
 
 Open SCM, then ask Claude Code for the job, for example:
 
-- "Use SCM to find dentists in Austin TX with at least 4 stars"
-- "Crawl example.com with SCM and tell me which pages have no internal links"
 - "Add these 10 page ideas to my SEO Workspace"
 - "Use the local-seo skill to plan service pages for my plumbing business in Austin and its suburbs"
+- "Use SCM to find dentists in Austin TX with at least 4 stars"
+- "Crawl example.com with SCM and tell me which pages have no internal links"
 
 ## What the plugin runs and sends
 

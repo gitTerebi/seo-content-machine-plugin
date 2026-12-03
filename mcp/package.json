@@ -1,7 +1,7 @@
 {
   "name": "seo-content-machine-mcp",
-  "version": "1.1.1",
-  "description": "MCP server for SEO Content Machine: run its scraping, crawling, search results, Google Maps, YouTube subtitles and SEO Workspace tasks from Claude Code, Codex or any MCP client.",
+  "version": "1.1.2",
+  "description": "MCP server for SEO Content Machine. Plan pages in an SEO Workspace from Claude Code, Codex or any MCP client, and have SCM research, write and review each one as a draft. Also runs SCM's scraping, crawling, search results, Google Maps and YouTube subtitles tasks.",
   "mcpName": "com.seocontentmachine/scm",
   "type": "module",
   "bin": {

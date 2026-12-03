@@ -2,7 +2,16 @@
 
 Connects Claude Code, Codex, Claude Desktop or any MCP client to [SEO Content Machine](https://seocontentmachine.com/?utm_source=npm-mcp&utm_medium=mcp&utm_campaign=npm&utm_content=readme) (SCM), the desktop SEO workspace.
 
-Your assistant can then create and run SCM tasks and read their results: article scraping from search results, site crawls, search result lists, Google Maps listings, YouTube subtitles, archive.org downloads and SEO Workspace pages. The work runs inside the SCM app on your machine, with its own browser and task queue.
+Your assistant can then plan SEO pages in SCM and have SCM write them:
+
+- plan pages in an SEO Workspace: the brief, the page list and the site plan of hubs and the pages under them
+- read the Workspace's pages, site plan and the Search Console data the user imported in the app
+- hand a batch of pages to a Page Pipeline, which researches, writes and reviews each page and saves it as a draft
+- follow the run, read the drafts and their review scores, and resume or stop a run
+
+The user reviews and publishes the drafts in the SCM app.
+
+Your assistant can also create and run SCM's other tasks and read their results: article scraping from search results, site crawls, search result lists, Google Maps listings, YouTube subtitles and archive.org downloads. The work runs inside the SCM app on your machine, with its own browser and task queue.
 
 ## Requirements
 
@@ -36,6 +45,11 @@ If you set an API key in SCM (Settings > App > Api secret key), pass it as `SCM_
 
 | Tool | What it does |
 | --- | --- |
+| `seo_workspace_create` | Create an empty SEO Workspace |
+| `workspace_query` | Read an SEO Workspace: its pages, site plan, brief, documents, crawl and Search Console data |
+| `workspace_write` | Add or update pages, the site plan, the brief or documents in an SEO Workspace, with undo in the app |
+| `workspace_create_pages` | Hand SEO Workspace pages to a Page Pipeline, which researches, writes and reviews each one as a draft |
+| `workspace_documents_edit` | Replace exact text in one SEO Workspace document |
 | `task_list`, `task_get`, `task_results` | List SCM tasks, read one with its log, read the result rows of its last run, which point to its output files |
 | `task_run`, `task_cancel`, `task_delete` | Start (or start over with `fromStart`), stop or delete a task |
 | `page_pipeline_upsert` | Create or change a Page Pipeline: AI pages from page templates, or articles scraped from search results, for a list of keywords |
@@ -46,11 +60,6 @@ If you set an API key in SCM (Settings > App > Api secret key), pass it as `SCM_
 | `youtube_subtitles_create` | Save the subtitles of YouTube videos, from video URLs or keyword searches |
 | `web_archives_create` | Download the newest archive.org copy of each page on a domain |
 | `local_listings_create` | Scrape Google Maps listings, such as "plumbers in denver" |
-| `seo_workspace_create` | Create an empty SEO Workspace |
-| `workspace_query` | Read an SEO Workspace: its pages, site plan, brief, documents, crawl and Search Console data |
-| `workspace_write` | Add or update pages, the site plan, the brief or documents in an SEO Workspace, with undo in the app |
-| `workspace_create_pages` | Hand SEO Workspace pages to a Page Pipeline, which researches, writes and reviews each one as a draft |
-| `workspace_documents_edit` | Replace exact text in one SEO Workspace document |
 | `web_search`, `browser_open`, `cdp_open` | Search the web, read a page, or drive a real browser |
 | `render_pdf` | Print an HTML document to a PDF file |
 
